@@ -1,5 +1,10 @@
 # Video Enhancement Tool / 视频增强工具
 
+> **License / 许可:** Original code authored by bennix: **GPL-3.0-only**.
+> Upstream and third-party material retain their original terms and notices.
+> See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md) for the current licensing scope.
+
+
 This project provides a Python script for enhancing video quality using super-resolution techniques.
 
 本项目提供了一个使用超分辨率技术来提高视频质量的Python脚本。
@@ -54,9 +59,9 @@ The script uses the ESPCN (Efficient Sub-Pixel Convolutional Neural Network) mod
 
 ## License / 许可证
 
-This project is licensed under the MIT License 
+Original code authored by bennix is licensed under GPL-3.0-only 
 
-本项目采用MIT许可证 
+本项目中 bennix 原创代码采用 GPL-3.0-only 
 
 ## Acknowledgments / 致谢
 
