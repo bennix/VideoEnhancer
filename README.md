@@ -72,3 +72,11 @@ Original code authored by bennix is licensed under GPL-3.0-only
 - ESPCN模型来自[TF-ESPCN](https://github.com/fannymonori/TF-ESPCN)
 - 使用OpenCV进行图像处理
 - 使用MoviePy处理视频
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
