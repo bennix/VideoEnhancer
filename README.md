@@ -1,6 +1,6 @@
 # Video Enhancement Tool / 视频增强工具
 
-> **License / 许可:** Original code authored by bennix: **GPL-3.0-only**.
+> **License / 许可:** Original code authored by bennix: **MITNC-1.0**.
 > Upstream and third-party material retain their original terms and notices.
 > See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md) for the current licensing scope.
 
@@ -59,9 +59,9 @@ The script uses the ESPCN (Efficient Sub-Pixel Convolutional Neural Network) mod
 
 ## License / 许可证
 
-Original code authored by bennix is licensed under GPL-3.0-only 
+Original code authored by bennix is licensed under MITNC-1.0 
 
-本项目中 bennix 原创代码采用 GPL-3.0-only 
+本项目中 bennix 原创代码采用 MITNC-1.0 
 
 ## Acknowledgments / 致谢
 
